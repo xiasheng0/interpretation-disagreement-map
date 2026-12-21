@@ -17,4 +17,4 @@ Data sources: MAESTRO v3.0.0 (CC BY-NC-SA 4.0); score MIDI: Mutopia Project Chop
 
 License: CC BY 4.0. AI collaboration disclosure: see the first page of the paper.
 
-Preprints: OSF Preprints and Zenodo DOIs will be linked here after registration.
+Archived at Zenodo: [10.5281/zenodo.25504151](https://doi.org/10.5281/zenodo.25504151) (concept DOI: 10.5281/zenodo.25504150). OSF Preprints link to be added.
