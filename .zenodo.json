@@ -1,0 +1,11 @@
+{
+  "title": "Interpretation Lives in Disagreement: MIDI Quantification and Disagreement Maps of Piano Performance — A Case Study of Ten Performances of Chopin's Ballade No. 1",
+  "description": "Preprint (English and Chinese editions) with analysis code and per-measure data. Using ten performances of Chopin's Ballade No. 1, Op. 23 from the MAESTRO dataset, the paper measures inter-performer disagreement in tempo (relative measure durations) and dynamics measure by measure, screens disagreement peaks against density artifacts, subsample instability and sparse measures, and validates the pipeline on all eight MAESTRO recordings of Ballade No. 4, Op. 52. Screened tempo candidates: mm. 4-7, 101-103, 201-203, 249-256; dynamics: mm. 28-33, 76-80, 199-201; m. 251 is the only FWER-significant measure (max-T p = 0.006). The section-boundary association is exploratory and largely confounded with average stretch. Data: MAESTRO v3.0.0 (CC BY-NC-SA 4.0); score MIDI: Mutopia (CC BY-SA 4.0). AI collaboration disclosure on the first page of the paper.",
+  "creators": [
+    {"name": "Chen, Ling", "affiliation": "Fujian Vocational College of Art"}
+  ],
+  "keywords": ["piano performance", "interpretation", "MIDI quantification", "disagreement map", "Chopin Ballade No. 1", "performance measurement", "expressive timing"],
+  "license": "CC-BY-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint"
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "year": "2004",
+  "file": "2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_07_Track07_wav.midi",
+  "matched": 4748,
+  "notes": 5156,
+  "vel_median": 70.0
+ },
+ {
+  "year": "2004",
+  "file": "2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_06_Track06_wav.midi",
+  "matched": 4754,
+  "notes": 5017,
+  "vel_median": 61.0
+ },
+ {
+  "year": "2004",
+  "file": "2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--2.midi",
+  "matched": 4782,
+  "notes": 5158,
+  "vel_median": 74.0
+ },
+ {
+  "year": "2015",
+  "file": "2015/MIDI-Unprocessed_R2_D2-12-13-15_mid--AUDIO-from_mp3_12_R2_2015_wav--5.midi",
+  "matched": 4699,
+  "notes": 5112,
+  "vel_median": 73.0
+ },
+ {
+  "year": "2013",
+  "file": "2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_12_R2_2013_wav--3.midi",
+  "matched": 4695,
+  "notes": 5046,
+  "vel_median": 68.0
+ },
+ {
+  "year": "2013",
+  "file": "2013/ORIG-MIDI_01_7_10_13_Group_MID--AUDIO_08_R3_2013_wav--3.midi",
+  "matched": 4766,
+  "notes": 5169,
+  "vel_median": 74.0
+ },
+ {
+  "year": "2011",
+  "file": "2011/MIDI-Unprocessed_04_R2_2011_MID--AUDIO_R2-D2_03_Track03_wav.midi",
+  "matched": 4716,
+  "notes": 5031,
+  "vel_median": 67.0
+ },
+ {
+  "year": "2011",
+  "file": "2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_05_Track05_wav.midi",
+  "matched": 4778,
+  "notes": 5144,
+  "vel_median": 74.0
+ },
+ {
+  "year": "2011",
+  "file": "2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_10_Track10_wav.midi",
+  "matched": 4676,
+  "notes": 4972,
+  "vel_median": 65.0
+ },
+ {
+  "year": "2017",
+  "file": "2017/MIDI-Unprocessed_046_PIANO046_MID--AUDIO-split_07-06-17_Piano-e_2-02_wav--4.midi",
+  "matched": 4693,
+  "notes": 5049,
+  "vel_median": 70.0
+ }
+]
